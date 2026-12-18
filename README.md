@@ -2,6 +2,16 @@
 
 ### 설명 가능한 머신러닝 기반 고객 이탈 예측 및 리텐션 전략 분석
 
+## Key Results
+
+- ROC-AUC: 0.8298
+- Recall: 72.46%
+- Precision: 53.98%
+- Lift: 2.03x
+- Final Model: Random Forest
+- Explainability: Global & Local SHAP
+[View Analysis Notebook](telco_customer_churn.ipynb)
+
 ## 1. 프로젝트 개요
 
 고객의 서비스 이용 정보와 계약 특성을 활용해 고객 이탈을 예측하고, 모델의 예측 근거를 설명하는 개인 데이터 분석 프로젝트입니다.
