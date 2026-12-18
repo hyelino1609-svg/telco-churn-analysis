@@ -1,6 +1,3 @@
-# telco-churn-analysis
-Customer Churn Prediction and Explainable AI with SHAP
-
 # Telco Customer Churn Analysis
 
 ### 설명 가능한 머신러닝 기반 고객 이탈 예측 및 리텐션 전략 분석
@@ -44,6 +41,8 @@ Customer Churn Prediction and Explainable AI with SHAP
 
 ## 5. 검증 데이터 모델 성능 비교
 
+![Model Comparison](figures/model_comparison.png)
+
 | Model | ROC-AUC | Precision | Recall | F1 |
 |---|---:|---:|---:|---:|
 | Logistic Regression | 0.8600 | 0.6981 | 0.5936 | 0.6416 |
@@ -61,6 +60,8 @@ Customer Churn Prediction and Explainable AI with SHAP
 이를 근거로 Random Forest를 최종 모델로 선정하였습니다.
 
 ## 6. 최종 테스트 성능
+
+![Confusion Matrix](figures/confusion_matrix.png)
 
 - Model: Random Forest
 - Threshold: 0.3486
@@ -82,6 +83,10 @@ Customer Churn Prediction and Explainable AI with SHAP
 ## 7. SHAP 분석
 
 ### Global Explanation
+
+![SHAP Importance](figures/shap_importance.png)
+
+![SHAP Summary](figures/shap_summary.png)
 
 | Feature | Mean Absolute Grouped SHAP Value |
 |---|---:|
